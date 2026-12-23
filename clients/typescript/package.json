@@ -21,7 +21,7 @@
     "prebuild": "npm run lint:ores"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "license": "MIT",
   "oresLint": {
